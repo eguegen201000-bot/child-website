@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup from</title>
+</head>
+<body>
+<table border="0" width="100%" height="100">
+    <tr bgcolor="#DDA0DD" align="center">
+      <td  align="right"><a href="all.html">Home</a><br>
+          <a href="gallery.html">Gallery page</a><br>
+    </tr>
+</table>
+<hr>
+    <form id="f1" method="post" onsubmit="return submitDisplay()">
+       
+        <table border="0" width="300" cellspacing="0" cellpading="20" align="center" bgcolor="#EE82EE" >
+            <tr>
+            <h1 align="center"><font weight="40">Signup form </font></h1>
+        <p align="center"><strong>To be Part of this ministry you must signup</strong></p> 
+    
+            </tr>
+        
+            <tr align="center">
+                <td >
+                    <p>Name:<input type="name" name="Name:" required placeholder="Enter your full Name"/>
+                </td>
+                 </tr>
+                <tr align="center">
+                <td>
+                      <p>Age(4-15):<input type="number" name="age" required size="2" min="4" max="15"/></p>
+                </td>
+                </tr>
+                <tr align="center">
+                    <td>
+                        <p>Phone:<input type="number" name="phone" size="10" multiple
+                            placeholder="+251"/></p> 
+                    </td>
+                </tr>
+                <tr align="left">
+                    <td>
+                     <p>Gender:</p>
+                  <p></p><input type="radio" name="gender" required/>Male<br>
+                     <input type="radio" name="gender" required/>Female</p> 
+                    </td>
+              
+              
+                    <td>
+                    <p>Famliy:</p>
+           <p><input type="checkbox" name="familiy" required/>Both<br>
+            <input type="checkbox" name="familiy" required/>Mother<br>
+            <input type="checkbox" name="familiy" required/>Father<br>
+            <input type="checkbox" name="familiy" required/>Other</p>
+                    </td>
+                   </tr>
+                   <tr>
+                    <td>
+                        <p>Place:</p>
+                        <select name="place" id="place1">
+                        <option value="Rufael">Rufael</option>
+                        <option value="enekulale fabrica">Enekulale fabrica</option>
+                        <option value="pastor">Pastor</option>
+                        <option value="aseko">Aseko</option>
+                        <option value="medhaniyalem">Medaniyalem</option>
+                        <option value="kuas meda">kuas meda</option>
+                        <option value="shegole">shegole</option>
+                        <option value="cmc">CMC</option>
+                        <option value="burayu">Burayu</option></select>
+                    </td>
+                   </tr>
+                   <tr>
+                    <td>
+                        <p>Your teachers is:</p>
+                        <p><textarea name="textarear1" id="textarear1"></textarea></p>
+                    </td>
+                   </tr>
+                   <tr align="center">
+                    <td>
+                        <p><input type="submit" name="submit" value="submit" onclick="return submitDisplay()">
+                           <input type="reset" name="reset" value="reset"/></p>
+                    </td>
+                   </tr>
+        
+        </table> 
+    </form>
+</body>
+</html>
